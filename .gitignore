@@ -1,0 +1,13 @@
+node_modules
+temp
+build
+dist
+.DS_Store
+package.ts
+
+# VS Code
+.vscode/*
+*.vsix
+
+# IDEA files
+.idea
